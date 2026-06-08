@@ -1,0 +1,29 @@
+# API keys and credentials
+api_config.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+
+# SQLite databases
+*.db
+
+# Data outputs
+03_query_and_analyze/output/
+
+# Dash
+04_dashboard/*.html
+04_dashboard/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

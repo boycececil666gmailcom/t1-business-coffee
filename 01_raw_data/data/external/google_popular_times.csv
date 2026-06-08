@@ -1,0 +1,177 @@
+entity,entity_type,store_id,competitor_id,chain,source,hour,estimated_visitors,popularity_pct
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),7,17,2
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),8,29,6
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),9,52,8
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),10,58,10
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),11,49,8
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),12,63,13
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),13,61,11
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),14,41,8
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),15,34,7
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),16,28,5
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),17,25,4
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),18,22,4
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),19,19,3
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),20,16,2
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),21,10,1
+cafe 砂古 本店,ours,S001,,cafe 砂古,Google Popular Times (Wi-Fi実測),22,4,1
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),7,22,2
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),8,34,6
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),9,69,7
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),10,85,10
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),11,67,8
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),12,77,12
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),13,67,11
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),14,61,7
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),15,50,7
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),16,36,5
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),17,34,4
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),18,27,3
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),19,24,3
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),20,19,3
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),21,11,1
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks,Google Popular Times (推計),22,7,1
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),7,18,2
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),8,29,6
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),9,47,9
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),10,59,8
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),11,47,9
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),12,69,12
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),13,66,10
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),14,40,7
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),15,39,7
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),16,35,5
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),17,22,5
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),18,19,3
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),19,22,3
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),20,16,3
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),21,10,1
+Starbucks 並木通り店,competitor,,COMP002,Starbucks,Google Popular Times (推計),22,5,1
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),7,14,3
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),8,29,5
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),9,35,7
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),10,37,11
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),11,42,8
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),12,52,13
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),13,41,9
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),14,39,7
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),15,25,6
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),16,23,5
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),17,24,4
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),18,17,4
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),19,16,3
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),20,13,2
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),21,7,1
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks,Google Popular Times (推計),22,4,1
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),7,27,2
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),8,46,5
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),9,96,7
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),10,96,10
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),11,73,7
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),12,119,13
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),13,89,10
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),14,90,9
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),15,72,6
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),16,53,5
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),17,49,5
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),18,34,3
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),19,31,3
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),20,26,2
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),21,15,1
+Doutor 並木通り本店,competitor,,COMP004,Doutor,Google Popular Times (推計),22,11,1
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),7,21,2
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),8,33,6
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),9,73,9
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),10,62,9
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),11,53,10
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),12,89,11
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),13,75,11
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),14,54,8
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),15,44,6
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),16,50,5
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),17,29,5
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),18,28,4
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),19,23,3
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),20,19,3
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),21,15,1
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor,Google Popular Times (推計),22,6,0
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),7,38,2
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),8,74,5
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),9,95,7
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),10,126,8
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),11,92,10
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),12,136,11
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),13,134,11
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),14,110,7
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),15,84,6
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),16,72,6
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),17,55,5
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),18,48,3
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),19,52,3
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),20,32,2
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),21,22,1
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle,Google Popular Times (推計),22,11,1
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),7,20,3
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),8,46,6
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),9,60,10
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),10,68,8
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),11,72,7
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),12,102,12
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),13,82,10
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),14,63,7
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),15,44,6
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),16,50,5
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),17,32,4
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),18,28,3
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),19,26,4
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),20,23,3
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),21,16,2
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲,Google Popular Times (推計),22,7,1
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),7,16,3
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),8,29,6
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),9,39,7
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),10,62,10
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),11,39,7
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),12,64,13
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),13,68,11
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),14,40,8
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),15,39,7
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),16,36,6
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),17,26,4
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),18,25,3
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),19,18,4
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),20,15,2
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),21,8,2
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲,Google Popular Times (推計),22,4,0
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),7,9,2
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),8,25,5
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),9,36,8
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),10,32,9
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),11,34,9
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),12,45,12
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),13,46,12
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),14,27,7
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),15,25,6
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),16,23,5
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),17,15,4
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),18,12,3
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),19,16,3
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),20,11,3
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),21,7,1
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent,Google Popular Times (推計),22,3,0
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),7,8,3
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),8,17,6
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),9,23,8
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),10,20,9
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),11,26,9
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),12,33,12
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),13,23,11
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),14,21,7
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),15,20,7
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),16,16,6
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),17,14,4
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),18,9,4
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),19,11,3
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),20,7,3
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),21,5,2
+Eleventh  並木通り,competitor,,COMP010,Independent,Google Popular Times (推計),22,2,0

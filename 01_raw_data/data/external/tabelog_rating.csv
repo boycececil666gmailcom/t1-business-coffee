@@ -1,0 +1,12 @@
+entity,entity_type,store_id,competitor_id,source,rating,review_count,rank_percentile,早起き_score,份量_score,CP_score,drive_score,dinner_budget,lunch_budget,note
+cafe 砂古 本店,ours,S001,,食べログ,4.2,312,87,4.5,3.6,4.0,3.6,0,520,自家焙煎老了店として高評価。咖啡質量も店铺雰囲気も好评。
+Starbucks 銀座通り店,competitor,,COMP001,食べログ,3.2,340,45,3.9,3.4,3.5,3.4,0,380,
+Starbucks 並木通り店,competitor,,COMP002,食べログ,3.1,210,42,3.4,3.3,3.4,3.1,0,420,
+Starbucks 花蕾通り店,competitor,,COMP003,食べログ,3.0,180,38,3.8,3.4,3.1,3.7,0,380,
+Doutor 並木通り本店,competitor,,COMP004,食べログ,3.3,450,50,3.4,3.3,3.3,3.6,0,420,
+Doutor 銀座中央通り店,competitor,,COMP005,食べログ,3.2,320,47,3.9,3.3,3.2,3.2,0,420,
+Blue Bottle 銀座店,competitor,,COMP006,食べログ,3.8,520,72,3.8,3.4,3.5,3.0,0,450,
+丸山珈琲 銀座店,competitor,,COMP007,食べログ,3.7,380,68,3.7,3.5,3.3,3.4,0,420,
+猿田彦珈琲 銀座本店,competitor,,COMP008,食べログ,3.6,290,63,3.6,3.2,3.5,3.4,0,380,
+CAFÉ ODR 銀座本店,competitor,,COMP009,食べログ,3.5,160,58,3.7,3.8,3.3,3.6,0,420,
+Eleventh  並木通り,competitor,,COMP010,食べログ,3.4,120,55,3.4,3.1,3.7,3.5,0,450,

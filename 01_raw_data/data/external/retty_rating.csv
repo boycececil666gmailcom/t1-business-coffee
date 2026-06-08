@@ -1,0 +1,12 @@
+entity,entity_type,store_id,competitor_id,source,rating,total_recommendations,five_star,four_star,three_star,two_star,one_star,recommendation_rate,note
+cafe 砂古 本店,ours,S001,,Retty,4.5,892,489,281,98,18,6,54.8,咖啡質量・店铺氛团・サービス全てで好评。66年老铺の贯彻力が评价されている。
+Starbucks 銀座通り店,competitor,,COMP001,Retty,3.5,420,168,126,84,29,12,71,
+Starbucks 並木通り店,competitor,,COMP002,Retty,3.3,310,124,93,62,21,9,65,
+Starbucks 花蕾通り店,competitor,,COMP003,Retty,3.2,280,112,84,56,19,8,62,
+Doutor 並木通り本店,competitor,,COMP004,Retty,3.4,560,224,168,112,39,16,67,
+Doutor 銀座中央通り店,competitor,,COMP005,Retty,3.3,480,192,144,96,33,14,65,
+Blue Bottle 銀座店,competitor,,COMP006,Retty,4.1,1450,580,435,290,101,43,85,
+丸山珈琲 銀座店,competitor,,COMP007,Retty,3.9,820,328,246,164,57,24,78,
+猿田彦珈琲 銀座本店,competitor,,COMP008,Retty,3.8,610,244,183,122,42,18,75,
+CAFÉ ODR 銀座本店,competitor,,COMP009,Retty,3.6,390,156,117,78,27,11,70,
+Eleventh  並木通り,competitor,,COMP010,Retty,3.5,310,124,93,62,21,9,68,

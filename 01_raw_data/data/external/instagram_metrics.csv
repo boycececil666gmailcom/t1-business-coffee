@@ -1,0 +1,12 @@
+entity,entity_type,store_id,competitor_id,source,followers,following,posts,avg_likes,avg_comments,engagement_rate,stories_per_week,reels_avg_views,hashtag_reach,top_hashtags,note
+cafe 砂古 本店,ours,S001,,Instagram,4820,312,1247,187,23,3.88,5,3200,35000,#自家焙煎 #銀座咖啡 #老了店 #砂古ブレンド #スペシャルティcoffee,昭和の氛围と自家焙煎のディズをビジュアルで传达。66年品牌の贯禄が投稿に现れている。
+Starbucks 銀座通り店,competitor,,COMP001,Instagram,1200,62,450,62,8,5.17,5,714,6042,,
+Starbucks 並木通り店,competitor,,COMP002,Instagram,980,114,380,55,7,5.61,2,490,8574,,
+Starbucks 花蕾通り店,competitor,,COMP003,Instagram,760,44,310,48,4,6.32,2,322,7015,,
+Doutor 並木通り本店,competitor,,COMP004,Instagram,2100,201,680,78,9,3.71,4,1239,18343,,
+Doutor 銀座中央通り店,competitor,,COMP005,Instagram,1750,197,520,65,5,3.71,2,974,8760,,
+Blue Bottle 銀座店,competitor,,COMP006,Instagram,8500,996,2100,310,36,3.65,3,4220,50711,,
+丸山珈琲 銀座店,competitor,,COMP007,Instagram,4200,568,980,175,22,4.17,5,2308,34114,,
+猿田彦珈琲 銀座本店,competitor,,COMP008,Instagram,3600,455,760,142,18,3.94,6,2000,26605,,
+CAFÉ ODR 銀座本店,competitor,,COMP009,Instagram,2800,195,640,115,16,4.11,2,891,23314,,
+Eleventh  並木通り,competitor,,COMP010,Instagram,1900,195,480,92,10,4.84,5,1110,11827,,

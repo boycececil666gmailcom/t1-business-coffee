@@ -1,0 +1,9 @@
+cert_id,cert_name,cert_body,level,issue_date,expiry_date,holder_name,holder_role,store_id,note
+CERT001,SCAJ認定焙煎士,SCAJ（日本スペシャルティコーヒー協会）,Gold,2015-06-01,2026-06-30,佐藤 健一,Store Manager,S001,焙煎技术最高責任者。1962年焙煎レシピの継承者。
+CERT002,SCAJ認定カフェマン,SCAJ（日本スペシャルティコーヒー協会）,Silver,2018-04-01,2027-03-31,山田 凛,Senior Barista,S001,拿鉄アート全国大会入賞。技術力なら一番。
+CERT003,JCRC認定老焙師,JCRC（日本珈琲研究中心）,Expert,2012-09-15,2025-09-14,田中 宏,Store Manager,S001,33年老焙師。哥伦比亚・ケニアを得意とする。
+CERT004,Q Grader,CQI（Coffee Quality Institute）,Professional,2019-11-20,2027-11-19,伊藤 美咲,Senior Barista,S001,カップオブエクセレンス評価员。豆のディズ評価の权威。
+CERT005,SCAJ认定烘焙师,SCAJ（日本スペシャルティコーヒー協会）,Bronze,2022-07-10,2027-07-09,鈴木 大輔,Barista,S001,次世代主力。2024年度最佳进步奖。
+CERT006,JCRC认定,JCRC（日本珈琲研究中心）,Intermediate,2023-03-15,2028-03-14,高橋 结月,Barista,S001,咖啡鉴定に強く、新商品的開発を担当。
+CERT007,SCAJ认定咖啡师,SCAJ（日本スペシャルティコーヒー協会）,Silver,2020-09-01,2026-08-31,小林 陸斗,Barista,S001,エスプレッソ抽出のエキスパート。ully出自己的咖啡哲学。
+CERT008,精品咖啡质量鉴定师,SCAJ（日本スペシャルティコーヒー協会）,Expert,2017-05-20,2025-05-19,渡辺 悠人,Senior Barista,S001,产地豆のディズ分析担当。66年从不间断の味を守る。

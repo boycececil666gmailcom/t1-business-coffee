@@ -1,0 +1,12 @@
+entity,entity_type,store_id,competitor_id,chain,distance_m,rating_google_maps,reviews_google_maps,rating_tabelog,reviews_tabelog,rating_retty,recommendations_retty,followers_instagram,avg_daily_traffic,specialty_type,established,seats,avg_ticket,note
+cafe 砂古 本店,ours,S001,,cafe 砂古 (独立系老了店),0,4.7,1567,4.2,312,4.5,892,4820,520,自家焙煎老了店,1962,35,1120,1962年創業の自家焙煎老了店。商圈内最高評価の自家焙煎老了店。
+Starbucks 銀座通り店,competitor,,COMP001,Starbucks (チェーン),80,4.2,892,3.2,340,3.5,1200,1200,401,チェーン咖啡店,2012,40,550,
+Starbucks 並木通り店,competitor,,COMP002,Starbucks (チェーン),120,4.1,654,3.1,210,3.3,980,980,294,チェーン咖啡店,2012,25,750,
+Starbucks 花蕾通り店,competitor,,COMP003,Starbucks (チェーン),200,4.0,543,3.0,180,3.2,760,760,244,チェーン咖啡店,2001,30,420,
+Doutor 並木通り本店,competitor,,COMP004,Doutor (チェーン),95,3.9,1203,3.3,450,3.4,2100,2100,541,チェーン咖啡店,2018,60,480,
+Doutor 銀座中央通り店,competitor,,COMP005,Doutor (チェーン),280,3.8,876,3.2,320,3.3,1750,1750,394,チェーン咖啡店,2001,25,620,
+Blue Bottle 銀座店,competitor,,COMP006,BlueBottle (チェーン),180,4.6,1456,3.8,520,4.1,8500,8500,655,スペシャルティ咖啡店,2005,25,750,
+丸山珈琲 銀座店,competitor,,COMP007,丸山珈琲 (チェーン),250,4.5,892,3.7,380,3.9,4200,4200,401,スペシャルティ咖啡店,2012,40,420,
+猿田彦珈琲 銀座本店,competitor,,COMP008,猿田彦珈琲 (チェーン),320,4.4,678,3.6,290,3.8,3600,3600,305,スペシャルティ咖啡店,2015,50,420,
+CAFÉ ODR 銀座本店,competitor,,COMP009,Independent (独立系),150,4.3,445,3.5,160,3.6,2800,2800,200,スペシャルティ咖啡店,2005,25,480,
+Eleventh  並木通り,competitor,,COMP010,Independent (独立系),130,4.2,312,3.4,120,3.5,1900,1900,140,スペシャルティ咖啡店,2005,50,550,

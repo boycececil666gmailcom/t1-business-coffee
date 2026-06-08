@@ -1,0 +1,21 @@
+employee_id,name,last_name,first_name,gender,store_id,role,hire_date,monthly_salary,hourly_wage,is_active,skills_score,coffee_cert
+E001,武田 陽菜,武田,陽菜,女性,S001,Senior Barista,2013-01-15,2800000,16470,True,87,Q Grader
+E002,山崎 陽太,山崎,陽太,男性,S001,Barista,2021-09-01,2300000,13529,True,70,Q Grader
+E003,井上 蓮,井上,蓮,男性,S001,Store Manager,2010-09-01,3500000,20588,True,75,SCAJ Gold
+E004,清水 大和,清水,大和,男性,S001,Barista,1990-04-01,2300000,13529,True,73,JCRC認定
+E005,山崎 莉子,山崎,莉子,女性,S001,Store Manager,2015-04-01,3500000,20588,True,99,SCAJ Gold
+E006,清水 美咲,清水,美咲,女性,S001,Senior Barista,2024-01-15,2800000,16470,True,86,JCRC認定
+E007,佐々木 健太,佐々木,健太,男性,S001,Barista,2013-01-15,2300000,13529,True,90,JCRC認定
+E008,田中 悠人,田中,悠人,男性,S001,Senior Barista,2018-04-01,2800000,16470,True,94,SCAJ Bronze
+E009,林 湊,林,湊,男性,S001,Store Manager,1998-06-01,3500000,20588,True,69,Q Grader
+E010,山本 芽,山本,芽,女性,S001,Barista,2015-04-01,2300000,13529,True,77,SCAJ Gold
+E011,渡辺 結月,渡辺,結月,女性,S001,Barista,2008-09-10,2300000,13529,True,93,SCAJ Silver
+E012,佐藤 拓海,佐藤,拓海,男性,S001,Barista,2013-01-15,2300000,13529,True,89,暂无
+E013,木村 拓海,木村,拓海,男性,S001,Barista,2018-04-01,2300000,13529,True,96,SCAJ Gold
+E014,木村 陽菜,木村,陽菜,女性,S001,Barista,2013-01-15,2300000,13529,True,71,SCAJ Bronze
+E015,木村 大輝,木村,大輝,男性,S001,Senior Barista,2013-01-15,2800000,16470,True,96,SCAJ Silver
+E016,中村 莉子,中村,莉子,女性,S001,Barista,2023-04-01,2300000,13529,True,86,JCRC認定
+E017,加藤 芽,加藤,芽,女性,S001,Senior Barista,2021-09-01,2800000,16470,True,93,JCRC認定
+E018,伊藤 凛,伊藤,凛,女性,S001,Senior Barista,1985-04-01,2800000,16470,True,66,JCRC認定
+E019,武田 陽菜,武田,陽菜,女性,S001,Barista,1995-07-20,2300000,13529,True,99,SCAJ Gold
+E020,木村 大和,木村,大和,男性,S001,Barista,1985-04-01,2300000,13529,True,83,SCAJ Bronze

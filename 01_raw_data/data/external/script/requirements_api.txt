@@ -1,0 +1,19 @@
+# 外部API/スクレイピング用 依存パッケージ
+# pip install -r requirements_api.txt
+
+# ── API系 ──────────────────────────────────────────────────────
+requests>=2.31.0           # HTTPリクエスト（Google Places, Tabelog, Retty, Instagram）
+
+# ── HTML解析 ───────────────────────────────────────────────────
+beautifulsoup4>=4.12.0     # WebスクレイピングのHTML解析
+lxml>=4.9.0                # BeautifulSoup高速パーサー
+
+# ── 環境変数 ───────────────────────────────────────────────────
+python-dotenv>=1.0.0       # .envファイルからAPIキーを読み込む
+
+# ── オプション ─────────────────────────────────────────────────
+# なかったら動かないスクリプト:
+#  - fetch_google_places.py  : python-dotenv (任意、API_KEY直書きでも可)
+#  - fetch_instagram.py     : python-dotenv (任意、同上)
+#  - fetch_tabelog.py       : requests + beautifulsoup4 + lxml (必須)
+#  - fetch_retty.py         : requests + beautifulsoup4 + lxml (必須)
